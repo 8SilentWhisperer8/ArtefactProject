@@ -32,7 +32,7 @@
 
 ## 🎯 Overview
 
-TriVium is a comprehensive usability analytics platform designed to evaluate how effectively users complete registration forms. The application measures key metrics including task completion rates, efficiency, user satisfaction, and overall usability to identify areas for improvement.
+TriVium is a creative usability analytics platform designed to evaluate how effectively users complete registration forms. The application measures key metrics including task completion rates, efficiency, user satisfaction, and overall usability to identify areas for improvement.
 
 ### Purpose
 
